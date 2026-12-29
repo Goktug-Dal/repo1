@@ -30,7 +30,7 @@ This project demonstrates a complete CI/CD pipeline implementation using GitHub 
 2. Flake8 runs linting checks
 3. Nose runs unit tests
 4. Tekton builds container image
-5. OpenShift deploys the application
+5. OpenShift deploys the application !
 
 ## ✅ Status
 - CI Pipeline: ✅ Passing
